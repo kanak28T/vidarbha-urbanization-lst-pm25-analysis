@@ -1,0 +1,4 @@
+year,season_window,mean_lst_c,min_lst_c,max_lst_c,mean_pm25_ugm3,mean_aod_550,built_up_share_pct,vegetation_share_pct,barren_agri_share_pct,water_share_pct,notes
+2005,Pre-Monsoon (Mar-May),37.8,24.1,46.2,34.5,0.31,8.4,54.2,33.1,4.3,"Baseline year; extreme negative cloud/no-data outliers (<0 C) masked"
+2015,Pre-Monsoon (Mar-May),39.4,25.6,48.5,46.8,0.42,14.7,47.1,34.0,4.2,"Mid-point; noticeable urban core expansion around Nagpur, Amravati & Akola"
+2025,Pre-Monsoon (Mar-May),41.2,26.9,50.8,58.3,0.53,21.9,39.6,34.4,4.1,"Latest window; peak UHI intensity and elevated regional PM2.5"
